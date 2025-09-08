@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You ❤️</title>
+  <style>
+    body {
+      background: #ffe6eb;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      font-family: Arial, sans-serif;
+    }
+    h1 {
+      color: #d63384;
+      font-size: 28px;
+      margin-bottom: 30px;
+    }
+    .btn {
+      padding: 15px 30px;
+      font-size: 20px;
+      border: none;
+      border-radius: 10px;
+      margin: 10px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    #yesBtn {
+      background-color: #ff4d6d;
+      color: white;
+    }
+    #noBtn {
+      background-color: #aaa;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <h1>Aap mujhse pyaar karte ho? ❤️</h1>
+  <div>
+    <button id="yesBtn" class="btn">Yes 😍</button>
+    <button id="noBtn" class="btn">No 🙈</button>
+  </div>
+
+  <script>
+    let yesBtn = document.getElementById("yesBtn");
+    let noBtn = document.getElementById("noBtn");
+    let yesSize = 20; // starting font size
+
+    noBtn.addEventListener("click", () => {
+      yesSize += 10; // increase size each time
+      yesBtn.style.fontSize = yesSize + "px";
+      yesBtn.style.padding = (yesSize/2) + "px " + yesSize + "px";
+      noBtn.style.fontSize = "12px"; // make no smaller
+      noBtn.style.padding = "5px 10px";
+    });
+
+    yesBtn.addEventListener("click", () => {
+      document.body.innerHTML = "<h1 style='color:#d63384;font-size:32px;'>Mujhe pata tha tum Yes hi bologe! 😍❤️</h1>";
+    });
+  </script>
+</body>
+</html>
